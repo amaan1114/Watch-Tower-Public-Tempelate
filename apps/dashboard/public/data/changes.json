@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "from": "2026-11-27T11:08:37.263Z",
-  "to": "2026-11-28T10:42:44.754Z",
+  "from": "2026-11-28T10:42:44.754Z",
+  "to": "2026-11-29T10:46:59.446Z",
   "baseline": false,
   "projects": [
     {
@@ -9,15 +9,9 @@
       "events": [
         {
           "type": "new-package-release",
-          "package": "eslint",
-          "previousLatest": "10.15.0",
-          "latest": "10.16.0"
-        },
-        {
-          "type": "new-package-release",
           "package": "lucide-react",
-          "previousLatest": "1.82.0",
-          "latest": "1.83.0"
+          "previousLatest": "1.83.0",
+          "latest": "1.84.0"
         }
       ]
     }
